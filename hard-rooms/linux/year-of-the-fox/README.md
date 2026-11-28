@@ -182,4 +182,4 @@ cat /home/rascal/.did-you-think-I-was-useless.root
 
 ..мой личный комментарий к машинке:
 
-- не знаю, как будто даже [The Server From Hell](https://github.com/amniz1ya1-droid/tryhackme-writeups/blob/main/medium-rooms/linux/the-server-from-hell/README.md) был сложнее, хотя он лишь medium. Я ожидал чего-то большего от *hard* машинок на TryHackMe
+- не знаю, как будто даже [The Server From Hell](https://github.com/amniz1ya1-droid/tryhackme-writeups/blob/main/medium-rooms/linux/the-server-from-hell/README.md) был сложнее, хотя он лишь medium. Я ожидал чего-то большего от *hard* машинок на TryHackMe. Стоит ли переписывать райтап и проходить машинку по оригинальному пути, а не с помощью CVE-2021-4034..?
