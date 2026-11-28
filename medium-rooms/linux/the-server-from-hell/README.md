@@ -1,4 +1,4 @@
-# TryHackMe: [The Server From Hell](https://tryhackme.com/room/theserverfromhell)
+# [TryHackMe](https://tryhackme.com): [The Server From Hell](https://tryhackme.com/room/theserverfromhell)
 
 *Дата: 05.11.26-08.11.26*
 
