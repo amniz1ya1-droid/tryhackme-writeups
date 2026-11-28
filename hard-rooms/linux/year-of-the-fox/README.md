@@ -1,4 +1,4 @@
-# TryHackMe: [Year of the Fox](https://tryhackme.com/room/yotf)
+# [TryHackMe](https://tryhackme.com): [Year of the Fox](https://tryhackme.com/room/yotf)
 
 *Дата: 28.11.26**
 
