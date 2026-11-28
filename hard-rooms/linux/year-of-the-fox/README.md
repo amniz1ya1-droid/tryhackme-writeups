@@ -178,3 +178,8 @@ cat /home/rascal/.did-you-think-I-was-useless.root
   3. **Обновить пакет polkit (в состав которого входит pkexec) до актуальной версии, а как временную меру забрать у него SUID бит**
 
 А всем удачного дня/вечера
+
+
+..мой личный комментарий к машинке:
+
+- не знаю, как будто даже [The Server From Hell](https://github.com/amniz1ya1-droid/tryhackme-writeups/blob/main/medium-rooms/linux/the-server-from-hell/README.md) был сложнее, хотя он лишь medium. Я ожидал чего-то большего от *hard* машинок на TryHackMe
