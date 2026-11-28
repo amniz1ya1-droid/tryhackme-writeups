@@ -144,7 +144,7 @@ chmod +x CVE-2021-4034.py
 /tmp/CVE-2021-4034.py
 ```
 
-[whoami results](images/whoami-results.jpg)
+![whoami results](images/whoami-results.jpg)
 
 И всё, теперь у нас есть `root`. Теперь читаем второй флаг:
 
