@@ -1,4 +1,4 @@
-# [TryHackMe](https://tryhackme.com): [Road](https://tryhackme.com/room/yotf)
+# [TryHackMe](https://tryhackme.com): [Road](https://tryhackme.com/room/road)
 
 **Дата: 29.11.26**
 
