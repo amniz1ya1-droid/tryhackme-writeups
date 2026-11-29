@@ -1,6 +1,6 @@
 # [TryHackMe](https://tryhackme.com): [Road](https://tryhackme.com/room/road)
 
-**Дата: 29.11.26**
+**Дата: 29.11.26-30.11.26**
 
 ### Сложность: Medium
 
